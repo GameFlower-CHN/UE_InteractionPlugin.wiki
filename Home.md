@@ -1,7 +1,7 @@
 # Welcome to the Interaction Plugin Wiki!
 
-You can find the documentation and tutorials you need in the right sidebar navigation. → → → → → → → → → → → → → → → →  
-在右侧的侧边栏导航可以找到您需要的文档教程。 → → → → → → → → → → → → → → → → → → → → → → → → → → → → → → →
+You can find the documentation and tutorials you need in the right sidebar navigation. → → → → → → → → → → → → → → →  
+在右侧的侧边栏导航可以找到您需要的文档教程。 → → → → → → → → → → → → → → → → → → → → → → → → → → → → →
 
 The link below can also navigate you to the target website.   
 下方链接也能为您导航到目标网站。
