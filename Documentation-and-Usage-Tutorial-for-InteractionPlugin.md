@@ -1,14 +1,17 @@
-# 启用插件
-## 1. 购买插件后，从 Epic Games 启动器中下载插件并安装到 UE 中，新建或打开一个项目，打开插件选项卡，搜索InteractionPlugin，启用插件后重启项目
-![QQ20250117-201753](https://github.com/user-attachments/assets/8ca01ad1-a1a9-43c6-9baf-c9647a2da688)
+# Enable plugin 启用插件
+## 1. After purchasing the plugin, download it from the Epic Games Launcher and install it into Unreal Engine. Create or open a project, go to the Plugins tab, search for "InteractionPlugin", enable the plugin, and then restart the project.
+## 购买插件后，从 Epic Games 启动器中下载插件并安装到 UE 中，新建或打开一个项目，打开插件选项卡，搜索InteractionPlugin，启用插件后重启项目
+![QQ20250117-203037](https://github.com/user-attachments/assets/968ddd3c-71c9-4f73-9777-70daf20bc838)
 
-## 2. 在内容浏览器设置中勾选“显示插件内容”选择“Maps”文件夹，打开“InteractionExampleMap”关卡，体验插件的功能
-![QQ20250117-203523](https://github.com/user-attachments/assets/c07baf91-ba6f-4c29-b170-b757cd4bcffa)
+## 2. In the Content Browser settings, check the "Show Plugin Content" option, select the "Maps" folder, open the "InteractionExampleMap" level, and experience the functionality of the plugin.
+## 在内容浏览器设置中勾选“显示插件内容”选择“Maps”文件夹，打开“InteractionExampleMap”关卡，体验插件的功能
+![QQ20250117-203655](https://github.com/user-attachments/assets/2cbd833d-c8bf-4f75-8dee-36b08c5490c9)
 
 
 ***
 
-# 使用插件
+# Use plugin 使用插件
+Taking the example of the sample level in the plugin, here are methods and tips for using the plugin:  
 插件中的示例关卡举例，以下是使用插件的方法与技巧：
 
 ## 1.开启交互检测射线
