@@ -6,7 +6,7 @@ You can find the documentation and tutorials you need in the right sidebar navig
 The link below can also navigate you to the target website.   
 下方链接也能为您导航到目标网站。
 
-* [Documentation & Tutorials | 文档教程]() 
+* [Documentation & Tutorials | 文档教程](https://github.com/GameFlower-CHN/UE_InteractionPlugin/wiki/Documentation-and-Usage-Tutorial-for-InteractionPlugin) 
 * [Support Discussions| 支持论坛](https://github.com/GameFlower-CHN/UE_InteractionPlugin/discussions/1) 
 * [Store Page | 商店页面]()
 * [Packaged Demo of Example Project | 示例Demo]()  
