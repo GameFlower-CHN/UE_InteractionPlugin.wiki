@@ -9,7 +9,7 @@
 ***
 
 # 使用插件
-以我示例关卡举例，以下是使用插件的方法与技巧：
+插件中的示例关卡举例，以下是使用插件的方法与技巧：
 
 ## 1.开启交互检测射线
 * 打开关卡使用的PlayerConteroller蓝图，在BeginPlay事件中调用“Start Single Line Trace and Wait For Interactable Targets”节点，如下图：
@@ -52,13 +52,15 @@
 ![QQ20250118-111841](https://github.com/user-attachments/assets/54fd757c-3e61-4d28-8f86-606e9890b994)
 ![QQ20250118-114442](https://github.com/user-attachments/assets/48ece92b-aab8-408d-a319-a92b51cbc243)
 
-
-# 修改插件C++源码
-
 ***
-，打开工程文件的目录右击工程文件（这个是要将插件拷贝到工程中），点击grenXXXXXX生成工程文件，（需要测试能否直接打开，蓝图工程是如何打开），直接在引擎中使用插件是否可以行，插件能否直接生成二进制文件和中间文件？
-第一种情况，在引擎中使用插件，创建工程后打开工程，选择插件，搜索InteractionPlugin，将插件勾选，并重启引擎。
-第二种情况，需要复制到项目中使用，这样就能直接修改插件源码，复制到工程中使用时，（是否需要右键生成，待测试），右键工程项目生成，在打开项目时，插件应该是会自动启用的，若在复制插件在工程中之前，就已经打开了工程，则重启工程，若所有步骤都完成后都没哟氡插件，则用代码编辑器（Rider/VS等）打开C++工程，找到Interaction.XXXX文件，查看插件是否已经启用，然后编译运行。若执行以上步骤后，还未能成功启用插件，请前往[xxx](test)发出问题讨论，我会协助你解决这个问题。
-插件更新
-从Epic Games lunch中更新
-若您将代码复制到工程中使用时，请将工程中Plugins文件夹下的InteractionPlugin文件删除，拷贝引擎-Plugins-市场（makxxx）-InteractionPlugin文件到工程目录中的Plugins文件夹下。
+
+
+# 在C++中修改与拓展InteractionPlugin
+## 1. 将插件拷贝至项目中
+* 插件安装到引擎后，打开引擎目录（安装在哪个版本就打开哪个版本）进入到 Engine\Plugins\Marketplace 文件夹，如下图：
+![QQ20250118-124119](https://github.com/user-attachments/assets/fa09a2db-b185-4dab-9166-154739067569)
+
+* 将“Interactor_[引擎版本号]”文件夹复制到类型为C++项目中的Plugins文件夹内，如果项目中没有Plugins文件夹，需要新建一个Plugins文件夹，如下图：
+![QQ20250118-124238](https://github.com/user-attachments/assets/1b5c626a-7042-439c-9a16-c135697b00df)
+
+## 2.用代码编辑器打开项目sln文件,就可以对插件代码进行修改与拓展了。
