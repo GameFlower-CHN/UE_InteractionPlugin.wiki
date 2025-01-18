@@ -7,11 +7,14 @@ The link below can also navigate you to the target website.
 下方链接也能为您导航到目标网站。
 
 * [Documentation & Tutorials | 文档教程]() 
-* [Support Discussions| 支持论坛]() 
+* [Support Discussions| 支持论坛](https://github.com/GameFlower-CHN/UE_InteractionPlugin/discussions/1) 
 * [Store Page | 商店页面]()
-* [Packaged Demo of Example Project | 示例项]()  
+* [Packaged Demo of Example Project | 示例Demo]()  
 
+Thank you once again for your purchase and support!
+再次感谢您的购买与支持！
+Wish you a pleasant development experience!
+😊祝您开发愉快~ 
 
-
-作者：GameFlower  
-联系方式：543061776@qq.com
+[Developer | 作者]：GameFlower  
+[Contact Information | 联系方式]：543061776@qq.com
