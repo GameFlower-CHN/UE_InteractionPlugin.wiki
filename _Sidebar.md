@@ -1,6 +1,6 @@
 # Navigation  
 
-* [Home](https://github.com/GameFlower-CHN/UE_InteractionPlugin/wiki)
+* [Home | 主页](https://github.com/GameFlower-CHN/UE_InteractionPlugin/wiki)
 * [Documentation & Tutorials | 文档教程]() 
 * [Support Discussions| 支持论坛](https://github.com/GameFlower-CHN/UE_InteractionPlugin/discussions/1) 
 * [Store Page | 商店页面]()
